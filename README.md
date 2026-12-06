@@ -5,6 +5,8 @@ A beginner-friendly EDA project exploring a dataset of the top 10,000 movies on 
 ## 📊 Overview
 
 This project walks through a complete, step-by-step exploratory data analysis of an IMDb movies dataset using **Python, Pandas, and Seaborn/Matplotlib**. It's structured in clear phases so it's easy to follow even for those new to data analysis.
+<img width="841" height="470" alt="proj_9" src="https://github.com/user-attachments/assets/bd21e54b-c5ac-4eb0-9faf-dae7f4deb8b2" />
+
 
 ## 🔍 Phases Covered
 
